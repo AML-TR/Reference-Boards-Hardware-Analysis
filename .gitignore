@@ -1,0 +1,13 @@
+# Editor / IDE
+.cursor/
+cursor-setup.json
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local / env (if any)
+.env
+.env.local
